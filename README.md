@@ -1,6 +1,10 @@
 # NaturaGlow · Plantilla de landing page para tiendas de cosméticos
 
-Landing page estática (HTML, CSS y JavaScript vanilla, sin frameworks ni proceso de build) pensada para vender como plantilla a tiendas de cosmética natural. Incluye catálogo con filtros por categoría, carrito persistente, pedido por WhatsApp, formulario de suscripción validado, páginas legales de ejemplo y configuración centralizada en un solo archivo.
+> English version: [README.en.md](README.en.md)
+
+Landing page estática (HTML, CSS y JavaScript vanilla, sin frameworks ni proceso de build) pensada para vender como plantilla a tiendas de cosmética natural. Incluye catálogo con filtros por categoría, carrito persistente, pedido por WhatsApp, formulario de suscripción validado, páginas legales de ejemplo, configuración centralizada en un solo archivo y animaciones/efectos al hacer scroll.
+
+Repositorio: <https://github.com/websalwaysdone-art/NaturaGlow>
 
 ## Estructura del proyecto
 
@@ -16,7 +20,8 @@ Landing page estática (HTML, CSS y JavaScript vanilla, sin frameworks ni proces
 │   ├── hero.webp       Fondo de la portada
 │   ├── avatar.svg      Avatar genérico de los testimonios
 │   └── *.webp          Fotos de producto optimizadas
-└── README.md
+├── README.md           Este archivo (español)
+└── README.en.md        Documentación en inglés
 ```
 
 ## Instalación y uso local
@@ -117,7 +122,7 @@ Recuerda actualizar el texto de la política de privacidad si empiezas a recoger
 
 ## Imágenes y licencias
 
-Las imágenes externas se descargaron y optimizaron en local como WebP dentro de `images/`. Las fotos de las clientas se sustituyeron por un avatar SVG genérico (`images/avatar.svg`), sin fotos de personas. El texto alternativo de cada imagen se define en `config.js` (`products[].alt` e `images.heroAlt`); el avatar es decorativo y usa `alt=""`.
+Todas las imágenes están en local dentro de `images/`, optimizadas en WebP (salvo el avatar SVG). Las fotos de las clientas se sustituyeron por un avatar SVG genérico (`images/avatar.svg`), sin fotos de personas. El texto alternativo de cada imagen se define en `config.js` (`products[].alt` e `images.heroAlt`); el avatar es decorativo y usa `alt=""`.
 
 | Archivo | Origen | Licencia / uso |
 | --- | --- | --- |
@@ -138,6 +143,17 @@ El proyecto es un sitio estático, sin comando de build.
 5. Comprueba la URL pública: navegación, carga de imágenes, carrito, enlace de WhatsApp y enlaces legales.
 
 > El formulario de suscripción solo guardará datos si lo conectas a un servicio (ver arriba). El pedido por WhatsApp no necesita backend.
+
+## Animaciones y efectos
+
+Todas las animaciones están hechas con CSS y JavaScript nativo (sin librerías):
+
+- **Hero:** zoom lento y continuo del fondo, entrada escalonada del texto y destello del icono de la etiqueta.
+- **Scroll:** barra de progreso bajo la barra de navegación, sombra de la navegación al bajar, enlace activo del menú según la sección visible y aparición suave (fade + subida) de encabezados, productos, beneficios, testimonios, cifras, CTA, newsletter y pie.
+- **Contadores:** las cifras (`stats` y `hero.stats`) cuentan desde 0 hasta su valor al entrar en pantalla, conservando prefijos y sufijos como `%`, `k+` o decimales.
+- **Microinteracciones:** elevación de tarjetas y botones, escala de iconos, desplazamiento de enlaces del pie, animación del contador del carrito al añadir y entrada deslizante del panel del carrito.
+- **Botón «Volver arriba»:** aparece tras desplazarse y vuelve al inicio con desplazamiento suave, devolviendo el foco al logo.
+- **Accesibilidad:** si el usuario tiene activado `prefers-reduced-motion`, las animaciones y transiciones se desactivan y todo el contenido se muestra directamente.
 
 ## Notas de accesibilidad y responsive
 
