@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NaturaGlow · Cosmética natural y sostenible. Productos de cuidado facial elaborados con ingredientes botánicos.">
+    <title>NaturaGlow - Belleza Natural</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body data-page-title="Belleza Natural">
+    <a href="#contenido" class="skip-link">Saltar al contenido principal</a>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar" id="navbar" aria-label="Navegación principal">
+        <div class="container">
+            <div class="nav-content">
+                <!-- Logo -->
+                <a href="index.html" class="logo">
+                    <span class="logo-circle"><span>N</span></span>
+                    <span class="logo-text">NaturaGlow</span>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="nav-links" id="navLinks">
+                    <a href="#productos" class="nav-link">Productos</a>
+                    <a href="#beneficios" class="nav-link">Beneficios</a>
+                    <a href="#testimonios" class="nav-link">Testimonios</a>
+                    <a href="#contacto" class="nav-link">Contacto</a>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="nav-actions">
+                    <button type="button" class="icon-btn cart-btn" id="cartBtn" aria-label="Abrir carrito, 0 productos" aria-haspopup="dialog" aria-controls="cartDrawer" aria-expanded="false">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
+                            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                            <line x1="3" y1="6" x2="21" y2="6"></line>
+                            <path d="M16 10a4 4 0 0 1-8 0"></path>
+                        </svg>
+                        <span class="cart-badge" id="cartBadge" aria-hidden="true">0</span>
+                    </button>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
+                        <svg class="menu-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
+                            <line x1="3" y1="12" x2="21" y2="12"></line>
+                            <line x1="3" y1="6" x2="21" y2="6"></line>
+                            <line x1="3" y1="18" x2="21" y2="18"></line>
+                        </svg>
+                        <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false" style="display: none;">
+                            <line x1="18" y1="6" x2="6" y2="18"></line>
+                            <line x1="6" y1="6" x2="18" y2="18"></line>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="#productos" class="mobile-link">Productos</a>
+                <a href="#beneficios" class="mobile-link">Beneficios</a>
+                <a href="#testimonios" class="mobile-link">Testimonios</a>
+                <a href="#contacto" class="mobile-link">Contacto</a>
+            </div>
+        </div>
+        <!-- Barra de progreso de lectura/scroll -->
+        <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    </nav>
+
+    <main id="contenido">
+        <!-- HERO SECTION -->
+        <section class="hero" id="hero">
+            <div class="hero-bg">
+                <img id="heroImage" src="images/hero.webp" alt="Placas con gotas de aceite y crema sobre fondo beige con hojas verdes" width="1920" height="1097" fetchpriority="high" decoding="async">
+                <div class="hero-overlay"></div>
+            </div>
+
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+                        </svg>
+                        <span id="heroBadgeText">100% Natural · Orgánico · Sostenible</span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        Descubre Tu
+                        <span class="hero-title-accent">Belleza Natural</span>
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        Productos de cuidado de la piel elaborados con ingredientes botánicos puros.
+                        Nutre, revitaliza y realza tu resplandor natural.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#productos" class="btn btn-secondary">
+                            Explorar Productos
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                        <a href="#beneficios" class="btn btn-outline-light">Ver Beneficios</a>
+                    </div>
+
+                    <div class="hero-stats" id="heroStats"></div>
+                </div>
+            </div>
+
+            <div class="hero-gradient"></div>
+        </section>
+
+        <!-- PRODUCTS SECTION -->
+        <section class="section" id="productos">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Colección Natural</span>
+                    <h2 class="section-title">Nuestros Productos</h2>
+                    <p class="section-subtitle">Cuidado de la piel elaborado con los mejores ingredientes naturales y botánicos</p>
+                </div>
+
+                <!-- Category Tabs -->
+                <div class="tabs" id="categoryTabs" role="group" aria-label="Filtrar productos por categoría"></div>
+
+                <!-- Products Grid -->
+                <div class="products-grid" id="productsGrid"></div>
+                <noscript>
+                    <p class="noscript-note">Activa JavaScript en tu navegador para ver los productos y usar el carrito.</p>
+                </noscript>
+            </div>
+        </section>
+
+        <!-- BENEFITS SECTION -->
+        <section class="section bg-gradient-subtle" id="beneficios">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">¿Por Qué Elegirnos?</span>
+                    <h2 class="section-title">Beneficios Naturales</h2>
+                    <p class="section-subtitle">Comprometidos con tu belleza y el bienestar del planeta</p>
+                </div>
+
+                <div class="benefits-grid" id="benefitsGrid"></div>
+
+                <!-- CTA Banner -->
+                <div class="cta-banner">
+                    <h3>Transforma Tu Rutina de Cuidado</h3>
+                    <p>Únete a miles de personas que han descubierto el poder de lo natural</p>
+                    <div class="cta-banner-buttons">
+                        <a href="#productos" class="btn btn-outline-light">Ver Colección Completa</a>
+                        <a href="#testimonios" class="btn btn-outline-light">Ver Testimonios</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS SECTION -->
+        <section class="section bg-accent" id="testimonios">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Testimonios</span>
+                    <h2 class="section-title">Lo Que Dicen Nuestras Clientas</h2>
+                    <p class="section-subtitle">Historias de transformación y satisfacción</p>
+                </div>
+
+                <div class="testimonials-container">
+                    <div class="testimonials-wrapper" id="testimonialsWrapper"></div>
+
+                    <!-- Navigation (móvil) -->
+                    <div class="testimonials-nav" id="testimonialsNav">
+                        <button type="button" class="testimonial-btn" id="prevTestimonial" aria-label="Testimonio anterior">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
+                                <polyline points="15 18 9 12 15 6"></polyline>
+                            </svg>
+                        </button>
+                        <div class="testimonials-dots" id="testimonialsDots"></div>
+                        <button type="button" class="testimonial-btn" id="nextTestimonial" aria-label="Testimonio siguiente">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Stats -->
+                <div class="stats-grid" id="statsGrid"></div>
+            </div>
+        </section>
+
+        <!-- CTA / CONTACT SECTION -->
+        <section class="section cta-section" id="contacto">
+            <div class="cta-pattern"></div>
+            <div class="container">
+                <div class="cta-content">
+                    <h2 class="cta-title">Comienza Tu Transformación Hoy</h2>
+                    <p class="cta-subtitle">
+                        Descubre la diferencia que hacen los productos naturales en tu piel.
+                        Tu rutina de belleza merece lo mejor de la naturaleza.
+                    </p>
+
+                    <div class="cta-features" id="envios">
+                        <!-- Se rellena desde config.js (shippingFeatures) -->
+                    </div>
+
+                    <div class="cta-buttons">
+                        <a href="#productos" class="btn btn-secondary btn-lg">Comprar Ahora</a>
+                        <a href="https://wa.me/" class="btn btn-outline-light btn-lg" id="contactWhatsappBtn" target="_blank" rel="noopener noreferrer">Contáctanos</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <!-- Newsletter -->
+            <div class="newsletter">
+                <div class="newsletter-content">
+                    <h3>Únete a Nuestra Comunidad</h3>
+                    <p>Recibe tips de belleza, ofertas exclusivas y novedades en tu email</p>
+                    <form class="newsletter-form" id="newsletterForm" novalidate>
+                        <label for="newsletterEmail" class="sr-only">Correo electrónico</label>
+                        <input type="email" id="newsletterEmail" name="email" placeholder="tu@email.com" autocomplete="email" required>
+                        <button type="submit" class="btn btn-secondary">Suscribirme</button>
+                    </form>
+                    <p class="newsletter-status" id="newsletterStatus" role="status" aria-live="polite"></p>
+                </div>
+            </div>
+
+            <!-- Footer Content -->
+            <div class="footer-content">
+                <div class="footer-column footer-brand">
+                    <div class="footer-logo">
+                        <a href="index.html" class="logo">
+                            <span class="logo-circle"><span>N</span></span>
+                            <span class="logo-text">NaturaGlow</span>
+                        </a>
+                    </div>
+                    <p data-brand-description>Cuidado de la piel natural y sostenible. Comprometidos con tu belleza y el bienestar del planeta.</p>
+                    <div class="social-links" id="socialLinks"></div>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Tienda</h4>
+                    <ul id="footerCategories"></ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Información</h4>
+                    <ul>
+                        <li><a href="#envios">Envíos y garantía</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                        <li><a href="privacidad.html">Política de Privacidad</a></li>
+                        <li><a href="terminos.html">Términos y Condiciones</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <!-- Contact Info -->
+            <div class="footer-contact">
+                <div class="contact-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                    <div>
+                        <p class="contact-label">Email</p>
+                        <a href="mailto:hola@naturaglow.com" id="contactEmail">hola@naturaglow.com</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                    <div>
+                        <p class="contact-label">Teléfono</p>
+                        <a href="tel:+34900123456" id="contactPhone">+34 900 123 456</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    <div>
+                        <p class="contact-label">Dirección</p>
+                        <p id="contactAddress">Calle Natural 123, Madrid, España</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Aviso de contenido de ejemplo (se desactiva en config.js) -->
+            <div class="demo-notice" id="demoNotice" hidden>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="12" y1="16" x2="12" y2="12"></line>
+                    <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                </svg>
+                <p id="demoNoticeText"></p>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear">2026</span> <span data-brand-name>NaturaGlow</span>. Todos los derechos reservados.</p>
+                <div class="footer-links">
+                    <a href="privacidad.html">Política de Privacidad</a>
+                    <a href="terminos.html">Términos y Condiciones</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CARRITO (panel lateral) -->
+    <div class="cart-overlay" id="cartOverlay" hidden></div>
+    <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" hidden>
+        <div class="cart-header">
+            <h2 class="cart-title" id="cartTitle">Tu carrito</h2>
+            <button type="button" class="icon-btn cart-close" id="cartCloseBtn" aria-label="Cerrar carrito">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+
+        <div class="cart-body">
+            <p class="cart-empty" id="cartEmpty">Tu carrito está vacío. Añade productos para preparar tu pedido.</p>
+            <ul class="cart-items" id="cartItems"></ul>
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>Total</span>
+                <strong id="cartTotal">0,00 €</strong>
+            </div>
+            <button type="button" class="btn btn-whatsapp" id="whatsappOrderBtn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+                Pedir por WhatsApp
+            </button>
+            <button type="button" class="cart-clear" id="cartClearBtn">Vaciar carrito</button>
+        </div>
+    </aside>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+        </svg>
+        <span id="toastMessage">Producto agregado al carrito</span>
+    </div>
+
+    <!-- Botón volver arriba (aparece al hacer scroll) -->
+    <button type="button" class="back-to-top" id="backToTop" aria-label="Volver arriba" hidden>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <line x1="12" y1="19" x2="12" y2="5"></line>
+            <polyline points="5 12 12 5 19 12"></polyline>
+        </svg>
+    </button>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
